@@ -3,13 +3,21 @@ from collections import Counter
 from pathlib import Path
 
 import pandas as pd
-from pydriller import Repository
+from pydriller import ModificationType, Repository
+
+
+def current_name(path, renamed):
+    # follow the renames until we reach the newest name
+    while path in renamed:
+        path = renamed[path]
+    return path
 
 
 def build_history(repo_path):
     commits = Counter()
     authors = {}
     last_changed = {}
+    renamed = {}  # old name -> new name
     for commit in Repository(
         repo_path, only_modifications_with_file_types=[".py"]
     ).traverse_commits():
@@ -17,6 +25,20 @@ def build_history(repo_path):
             if m.new_path is None or not m.new_path.endswith(".py"):
                 continue
             path = m.new_path.replace("\\", "/")
+
+            if m.change_type == ModificationType.ADD:
+                # a brand new file, so forget any old rename of this name
+                renamed.pop(path, None)
+            elif m.change_type == ModificationType.RENAME:
+                old = m.old_path.replace("\\", "/")
+                if old not in renamed:
+                    # move everything we counted to the new name
+                    renamed.pop(path, None)
+                    renamed[old] = path
+                    commits[path] += commits.pop(old, 0)
+                    authors.setdefault(path, Counter()).update(authors.pop(old, {}))
+
+            path = current_name(path, renamed)
             commits[path] += 1
             authors.setdefault(path, Counter())[commit.author.name] += 1
             last_changed[path] = commit.committer_date.date()
