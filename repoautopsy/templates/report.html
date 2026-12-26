@@ -57,6 +57,7 @@
 <header><div class="page">
   <h1>RepoAutopsy report: {{ project }}</h1>
   <p>Made on {{ today }}{% if commit %} from the project as of its last commit ({{ commit }}){% endif %}.{% if only %} Only files under {{ only }} are shown.{% endif %}</p>
+  <p>{{ team }}</p>
 </div></header>
 <div class="page">
 <nav>
@@ -171,7 +172,7 @@
   <p>A high score means a file is risky, not that it is broken. Only Python files are read, and test files are left out of everything except the authors check. Someone who commits under two names is counted as two people.</p>
 </section>
 
-<footer>Made with RepoAutopsy by Group 4</footer>
+<footer>Made with RepoAutopsy by {{ team }}</footer>
 </div>
 </body>
 </html>

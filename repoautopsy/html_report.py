@@ -17,6 +17,7 @@ from chart import hotspot_chart, top_files_chart
 from ownership import LIMIT, MIN_COMMITS
 from todos import find_todo_lines, line_times
 
+TEAM = "Group 4: Akhilesh, Ajinkya, Amey and Aman"
 TEMPLATES = Path(__file__).parent / "templates"
 
 
@@ -94,6 +95,7 @@ def collect(folder, only=""):
 
     return dict(
         table=table,
+        team=TEAM,
         project=Path(folder).resolve().name,
         only=only,
         today=date.today().isoformat(),

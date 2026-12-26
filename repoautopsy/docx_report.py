@@ -189,6 +189,7 @@ def build_docx(folder, only=""):
     doc = new_document()
 
     doc.add_paragraph("RepoAutopsy report: " + data["project"], style="Title")
+    doc.add_paragraph(data["team"])
     made = f"Made on {data['today']}"
     if data["commit"]:
         made += f" from the project as of its last commit ({data['commit']})"

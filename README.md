@@ -1,6 +1,6 @@
 # RepoAutopsy
 
-Course project, Group 4.
+Course project by Group 4: Akhilesh, Ajinkya, Amey and Aman.
 
 RepoAutopsy checks a Python project and its git history, then points to the files that need attention first. It puts every check into one report, saved as an HTML page and as a Word document.
 
