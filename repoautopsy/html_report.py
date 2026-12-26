@@ -1,5 +1,7 @@
 """Put the results of every check into one HTML page.
 
+collect() gathers the results, and docx_report.py uses it too.
+
 cli.py runs this at the end. To rebuild only the page from the saved CSV files:
     python repoautopsy/html_report.py ../flask
 """
@@ -66,7 +68,8 @@ def chart_html(fig, first=False):
     )
 
 
-def build_report(folder, only=""):
+def collect(folder, only=""):
+    # everything a report needs, in one dictionary
     table = pd.read_csv("combined.csv")
     people = pd.read_csv("authors.csv")
     ownership = pd.read_csv("ownership.csv")
@@ -89,8 +92,8 @@ def build_report(folder, only=""):
     one_owner = one_owner.merge(biggest, on="path")
     one_owner = one_owner.sort_values("top_share", ascending=False)
 
-    page = Environment(loader=FileSystemLoader(TEMPLATES), autoescape=True)
-    return page.get_template("report.html").render(
+    return dict(
+        table=table,
         project=Path(folder).resolve().name,
         only=only,
         today=date.today().isoformat(),
@@ -106,6 +109,15 @@ def build_report(folder, only=""):
         limit=LIMIT,
         min_commits=MIN_COMMITS,
         notes=todo_notes(folder, table),
+    )
+
+
+def build_report(folder, only=""):
+    results = collect(folder, only)
+    table = results["table"]
+    page = Environment(loader=FileSystemLoader(TEMPLATES), autoescape=True)
+    return page.get_template("report.html").render(
+        **results,
         top_files=chart_html(top_files_chart(table), first=True),
         hotspots=chart_html(hotspot_chart(table)),
     )

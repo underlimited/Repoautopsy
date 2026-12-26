@@ -6,6 +6,7 @@ import typer
 
 from complexity import build_table
 from deadcode import build_deadcode
+from docx_report import save_docx
 from history import build_history
 from html_report import save_report
 from ownership import build_ownership
@@ -19,9 +20,9 @@ app = typer.Typer()
 def analyze(
     path: Path = typer.Argument(help="Folder of the project to check"),
     only: str = typer.Option("", help="Only show files under this folder, like src/"),
-    output: str = typer.Option("report.html", help="Name of the report file"),
+    output: str = typer.Option("report.html", help="Name of the HTML report"),
 ):
-    """Run every check on a project and save one HTML report."""
+    """Run every check on a project and save one report, as HTML and as Word."""
     if not (path / ".git").exists():
         print(path, "is not a git project (it has no .git folder)")
         raise typer.Exit(1)
@@ -50,6 +51,7 @@ def analyze(
     print("5/5 Report")
     merge_tables().to_csv("combined.csv", index=False)
     save_report(path, only, output)
+    save_docx(path, only, str(Path(output).with_suffix(".docx")))
     print("Finished in", timedelta(seconds=round(time.time() - start)))
 
 
