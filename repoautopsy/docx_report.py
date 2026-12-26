@@ -46,7 +46,7 @@ def to_picture(fig):
 
 def top_files_picture(table):
     top = table.head(10).iloc[::-1]  # so the biggest bar is at the top
-    fig, ax = plt.subplots(figsize=(6.7, 2.6), layout="constrained")
+    fig, ax = plt.subplots(figsize=(6.7, 2.4), layout="constrained")
     bars = ax.barh(top["path"], top["risk"], color=RED, height=0.65)
     ax.bar_label(bars, fmt="%.0f", padding=4)
     ax.set_xlabel("Risk (complexity x changes)")
@@ -103,7 +103,7 @@ def new_document():
     doc.styles["Normal"].paragraph_format.space_after = Pt(8)
     set_font(doc.styles["Title"], 28, RED, bold=True)
     set_font(doc.styles["Heading 1"], 18, RED, bold=True)
-    doc.styles["Heading 1"].paragraph_format.space_before = Pt(20)
+    doc.styles["Heading 1"].paragraph_format.space_before = Pt(14)
     doc.styles["Heading 1"].paragraph_format.space_after = Pt(6)
     border = doc.styles["Title"].element.pPr.find(qn("w:pBdr"))
     if border is not None:
@@ -189,7 +189,7 @@ def build_docx(folder, only=""):
     doc = new_document()
 
     doc.add_paragraph("RepoAutopsy report: " + data["project"], style="Title")
-    doc.add_paragraph(data["team"])
+    doc.add_paragraph(data["team"]).paragraph_format.space_after = Pt(0)
     made = f"Made on {data['today']}"
     if data["commit"]:
         made += f" from the project as of its last commit ({data['commit']})"
