@@ -1,0 +1,7 @@
+pandas
+radon
+vulture
+pydriller
+plotly
+jinja2
+typer

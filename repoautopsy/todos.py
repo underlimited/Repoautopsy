@@ -1,5 +1,7 @@
 import re
+import subprocess
 import sys
+import time
 from pathlib import Path
 
 import pandas as pd
@@ -19,24 +21,53 @@ def find_py_files(folder):
     return files
 
 
-def count_todos(path):
+def find_todo_lines(path):
     text = Path(path).read_text(encoding="utf-8", errors="ignore")
-    count = 0
-    for line in text.splitlines():
+    numbers = []
+    for number, line in enumerate(text.split("\n"), start=1):
         if PATTERN.search(line):
-            count += 1
-    return count
+            numbers.append(number)
+    return numbers
+
+
+def line_times(folder, path):
+    # ask git when each line of the file was last changed
+    result = subprocess.run(
+        ["git", "blame", "-w", "--line-porcelain", "--", path],
+        cwd=folder, capture_output=True, encoding="utf-8", errors="ignore",
+    )
+    times = []
+    for line in result.stdout.split("\n"):
+        if line.startswith("author-time "):
+            times.append(int(line.split()[1]))
+    return times
+
+
+def oldest_age(folder, path, numbers):
+    if not numbers:
+        return None
+    times = line_times(folder, path)
+    if not times:
+        return None  # git does not know this file yet
+    oldest = min(times[number - 1] for number in numbers)
+    return int((time.time() - oldest) // 86400)
 
 
 def build_todos(folder):
     root = Path(folder)
     rows = []
     for f in find_py_files(root):
+        path = f.relative_to(root).as_posix()
+        numbers = find_todo_lines(f)
         rows.append({
-            "path": f.relative_to(root).as_posix(),
-            "todos": count_todos(f),
+            "path": path,
+            "todos": len(numbers),
+            "oldest_todo_days": oldest_age(root, path, numbers),
         })
-    return pd.DataFrame(rows)
+    table = pd.DataFrame(rows)
+    # Int64 keeps whole numbers even when some rows are blank
+    table["oldest_todo_days"] = table["oldest_todo_days"].astype("Int64")
+    return table
 
 
 if __name__ == "__main__":
