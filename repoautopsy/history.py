@@ -44,6 +44,7 @@ def build_history(repo_path):
             last_changed[path] = commit.committer_date.date()
 
     rows = []
+    people = []  # one row for each author of each file
     for path in commits:
         if not (Path(repo_path) / path).exists():
             continue
@@ -54,11 +55,20 @@ def build_history(repo_path):
             "last_changed": last_changed[path],
             "top_author": authors[path].most_common(1)[0][0],
         })
-    return pd.DataFrame(rows)
+        for name, count in authors[path].most_common():
+            people.append({
+                "path": path,
+                "author": name,
+                "commits": count,
+                "share": round(count / commits[path] * 100, 1),
+            })
+    return pd.DataFrame(rows), pd.DataFrame(people)
 
 
 if __name__ == "__main__":
-    table = build_history(sys.argv[1])
+    table, people = build_history(sys.argv[1])
     print(table.head(10))
     table.to_csv("history.csv", index=False)
     print("Saved", len(table), "rows to history.csv")
+    people.to_csv("authors.csv", index=False)
+    print("Saved", len(people), "rows to authors.csv")

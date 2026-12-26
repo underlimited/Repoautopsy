@@ -1,36 +1,36 @@
-path,complexity,loc,commits,authors,last_changed,top_author,todos,dead_items
-docs/conf.py,3.0,101,78,14,2025-06-12,David Lord,0,1
-src/flask/app.py,4.31,1686,140,31,2026-10-30,David Lord,0,1
-src/flask/blueprints.py,2.4,128,60,17,2024-10-24,David Lord,0,0
-src/flask/cli.py,4.67,1126,68,18,2026-10-07,David Lord,0,1
-src/flask/config.py,3.06,367,25,7,2024-10-31,David Lord,0,0
-src/flask/ctx.py,2.03,540,44,8,2026-05-01,David Lord,0,1
-src/flask/debughelpers.py,4.11,179,17,3,2025-09-19,David Lord,0,1
-src/flask/globals.py,1.25,77,15,4,2025-09-19,David Lord,0,1
-src/flask/helpers.py,2.18,679,90,22,2026-10-07,David Lord,0,0
-src/flask/logging.py,3.67,79,13,4,2024-01-16,David Lord,0,0
-src/flask/sessions.py,1.81,385,36,8,2026-10-07,David Lord,0,0
-src/flask/signals.py,0.0,17,8,2,2023-08-16,David Lord,0,0
-src/flask/templating.py,2.31,212,21,5,2026-02-18,David Lord,0,0
-src/flask/testing.py,3.13,298,39,6,2026-08-11,David Lord,0,1
-src/flask/typing.py,0.0,87,26,12,2025-05-13,David Lord,0,0
-src/flask/views.py,4.5,191,20,6,2026-08-11,David Lord,0,0
-src/flask/wrappers.py,2.57,255,24,5,2026-10-30,David Lord,0,0
-src/flask/__init__.py,0.0,39,70,7,2025-03-29,David Lord,0,0
-src/flask/__main__.py,0.0,3,4,1,2021-01-29,David Lord,0,0
-src/flask/json/provider.py,2.38,215,12,2,2026-06-10,David Lord,0,0
-src/flask/json/tag.py,1.75,327,12,2,2024-04-07,David Lord,0,0
-src/flask/json/__init__.py,1.8,170,28,9,2025-09-19,David Lord,0,0
-src/flask/sansio/app.py,2.38,1014,21,6,2026-10-07,David Lord,0,1
-src/flask/sansio/blueprints.py,2.62,692,6,3,2025-08-19,pgjones,0,0
-src/flask/sansio/scaffold.py,1.85,800,9,3,2026-08-11,David Lord,0,1
-examples/celery/make_celery.py,0.0,4,1,1,2023-02-10,David Lord,0,0
-examples/tutorial/flaskr/auth.py,3.2,116,8,3,2023-11-15,David Lord,0,1
-examples/tutorial/flaskr/blog.py,2.8,125,7,2,2023-11-15,David Lord,0,1
-examples/tutorial/flaskr/db.py,1.4,56,5,2,2024-11-01,David Lord,0,0
-examples/tutorial/flaskr/__init__.py,2.0,48,5,3,2026-01-27,David Lord,0,0
-examples/javascript/js_example/views.py,1.0,18,7,2,2023-11-15,David Lord,0,0
-examples/javascript/js_example/__init__.py,0.0,5,5,1,2026-07-30,David Lord,0,0
-examples/celery/src/task_app/tasks.py,1.33,23,1,1,2023-02-10,David Lord,0,0
-examples/celery/src/task_app/views.py,1.5,38,1,1,2023-02-10,David Lord,0,0
-examples/celery/src/task_app/__init__.py,1.0,39,2,1,2026-07-30,David Lord,0,0
+path,complexity,loc,commits,authors,last_changed,top_author,todos,oldest_todo_days,dead_items,dead_names,top_share,one_owner,risk
+docs/conf.py,3.0,101,78,14,2025-06-12,David Lord,0,,1,setup (line 100),47.4,False,234.0
+examples/celery/make_celery.py,0.0,4,1,1,2023-02-10,David Lord,0,,0,,100.0,False,0.0
+examples/javascript/js_example/__init__.py,0.0,5,5,1,2026-07-30,David Lord,0,,0,,100.0,True,0.0
+examples/javascript/js_example/views.py,1.0,18,7,2,2023-11-15,David Lord,0,,0,,85.7,True,7.0
+examples/celery/src/task_app/__init__.py,1.0,39,2,1,2026-07-30,David Lord,0,,0,,100.0,False,2.0
+examples/celery/src/task_app/views.py,1.5,38,1,1,2023-02-10,David Lord,0,,0,,100.0,False,1.5
+examples/celery/src/task_app/tasks.py,1.33,23,1,1,2023-02-10,David Lord,0,,0,,100.0,False,1.3
+examples/tutorial/flaskr/auth.py,3.2,116,8,3,2023-11-15,David Lord,0,,1,load_logged_in_user (line 32),75.0,False,25.6
+examples/tutorial/flaskr/__init__.py,2.0,48,5,3,2026-01-27,David Lord,0,,0,,60.0,False,10.0
+examples/tutorial/flaskr/blog.py,2.8,125,7,2,2023-11-15,David Lord,0,,1,create (line 60),85.7,True,19.6
+examples/tutorial/flaskr/db.py,1.4,56,5,2,2024-11-01,David Lord,0,,0,,80.0,False,7.0
+src/flask/cli.py,4.67,1126,185,60,2026-10-07,David Lord,0,,1,_path_is_ancestor (line 691),39.5,False,864.0
+src/flask/sessions.py,1.81,385,93,30,2026-10-07,David Lord,0,,0,,43.0,False,168.3
+src/flask/templating.py,2.31,212,61,18,2026-02-18,Armin Ronacher,0,,0,,36.1,False,140.9
+src/flask/ctx.py,2.03,540,114,29,2026-05-01,Armin Ronacher,0,,1,__getattr__ (line 528),35.1,False,231.4
+src/flask/config.py,3.06,367,69,26,2024-10-31,David Lord,0,,0,,27.5,False,211.1
+src/flask/__init__.py,0.0,39,157,19,2025-03-29,David Lord,0,,0,,51.6,False,0.0
+src/flask/helpers.py,2.18,679,294,86,2026-10-07,David Lord,0,,0,,27.2,False,640.9
+src/flask/blueprints.py,2.4,128,5,3,2024-10-24,pgjones,0,,0,,40.0,False,12.0
+src/flask/wrappers.py,2.57,255,103,34,2026-10-30,David Lord,0,,0,,27.2,False,264.7
+src/flask/signals.py,0.0,17,29,11,2023-08-16,David Lord,0,,0,,31.0,False,0.0
+src/flask/testing.py,3.13,298,87,25,2026-08-11,David Lord,0,,1,json_dumps (line 88),49.4,False,272.3
+src/flask/__main__.py,0.0,3,11,5,2021-01-29,David Lord,0,,0,,54.5,False,0.0
+src/flask/app.py,4.31,1686,34,4,2026-10-30,David Lord,0,,1,open_instance_resource (line 445),76.5,False,146.5
+src/flask/views.py,4.5,191,47,24,2026-08-11,David Lord,0,,0,,38.3,False,211.5
+src/flask/debughelpers.py,4.11,179,38,10,2025-09-19,David Lord,0,,1,UnexpectedUnicodeError (line 17),42.1,False,156.2
+src/flask/typing.py,0.0,87,26,12,2025-05-13,David Lord,0,,0,,38.5,False,0.0
+src/flask/logging.py,3.67,79,28,10,2024-01-16,David Lord,0,,0,,42.9,False,102.8
+src/flask/globals.py,1.25,77,30,9,2025-09-19,David Lord,0,,1,__getattr__ (line 65),46.7,False,37.5
+src/flask/json/provider.py,2.38,215,12,2,2026-06-10,David Lord,0,,0,,91.7,True,28.6
+src/flask/json/__init__.py,1.8,170,78,33,2025-09-19,David Lord,0,,0,,35.9,False,140.4
+src/flask/json/tag.py,1.75,327,21,4,2024-04-07,David Lord,0,,0,,81.0,True,36.8
+src/flask/sansio/blueprints.py,2.62,692,115,41,2025-08-19,David Lord,0,,0,,34.8,False,301.3
+src/flask/sansio/app.py,2.38,1014,481,136,2026-10-07,Armin Ronacher,0,,1,shell_context_processor (line 858),30.1,False,1144.8
+src/flask/sansio/scaffold.py,1.85,800,56,18,2026-08-11,David Lord,0,,1,patch (line 335),51.8,False,103.6
