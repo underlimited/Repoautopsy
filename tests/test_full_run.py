@@ -5,6 +5,7 @@ from docx import Document
 from typer.testing import CliRunner
 
 from cli import app
+from conftest import git
 
 
 @pytest.fixture
@@ -46,6 +47,14 @@ def test_a_folder_without_git_gives_a_clear_message(run, tmp_path):
     result = run(tmp_path)
     assert result.exit_code == 1
     assert "is not a git project" in result.output
+
+
+def test_a_project_with_no_commits_gives_a_clear_message(run, tmp_path):
+    git(tmp_path, "init")
+    (tmp_path / "main.py").write_text("x = 1\n", encoding="utf-8")
+    result = run(tmp_path)
+    assert result.exit_code == 1
+    assert "has been committed to git yet" in result.output
 
 
 def word_text(name):

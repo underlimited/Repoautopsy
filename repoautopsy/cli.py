@@ -43,6 +43,9 @@ def analyze(
 
     print("4/5 History and authors (slow on projects with many commits)")
     history, people = build_history(str(path))
+    if history.empty:
+        print("No Python file in", path, "has been committed to git yet")
+        raise typer.Exit(1)
     history.to_csv("history.csv", index=False)
     people.to_csv("authors.csv", index=False)
     ownership = build_ownership(people)
