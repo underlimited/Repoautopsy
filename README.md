@@ -39,3 +39,15 @@ python repoautopsy/docx_report.py ../flask
 `report.py` joins these by file path into `combined.csv`. `html_report.py` and `docx_report.py` turn that into the two reports.
 
 The CSV files in this repository are from Flask.
+
+## Test it
+
+```
+python -m pytest
+```
+
+This takes a few seconds and does not touch your reports or CSV files. The tests build a tiny project with three commits in a temporary folder, where we already know every right answer. Then they check that RepoAutopsy finds the same answers.
+
+- `tests/conftest.py` builds the tiny project
+- `tests/test_checks.py` tests each check on its own
+- `tests/test_full_run.py` runs the whole program and opens both reports

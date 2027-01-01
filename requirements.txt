@@ -7,3 +7,4 @@ jinja2
 typer
 matplotlib
 python-docx
+pytest
