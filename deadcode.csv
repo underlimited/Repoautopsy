@@ -1,36 +1,36 @@
-path,dead_items
-docs/conf.py,1
-src/flask/app.py,1
-src/flask/blueprints.py,0
-src/flask/cli.py,1
-src/flask/config.py,0
-src/flask/ctx.py,1
-src/flask/debughelpers.py,1
-src/flask/globals.py,1
-src/flask/helpers.py,0
-src/flask/logging.py,0
-src/flask/sessions.py,0
-src/flask/signals.py,0
-src/flask/templating.py,0
-src/flask/testing.py,1
-src/flask/typing.py,0
-src/flask/views.py,0
-src/flask/wrappers.py,0
-src/flask/__init__.py,0
-src/flask/__main__.py,0
-src/flask/json/provider.py,0
-src/flask/json/tag.py,0
-src/flask/json/__init__.py,0
-src/flask/sansio/app.py,1
-src/flask/sansio/blueprints.py,0
-src/flask/sansio/scaffold.py,1
-examples/celery/make_celery.py,0
-examples/tutorial/flaskr/auth.py,1
-examples/tutorial/flaskr/blog.py,1
-examples/tutorial/flaskr/db.py,0
-examples/tutorial/flaskr/__init__.py,0
-examples/javascript/js_example/views.py,0
-examples/javascript/js_example/__init__.py,0
-examples/celery/src/task_app/tasks.py,0
-examples/celery/src/task_app/views.py,0
-examples/celery/src/task_app/__init__.py,0
+path,dead_items,dead_names
+docs/conf.py,1,setup (line 100)
+examples/celery/make_celery.py,0,
+examples/javascript/js_example/__init__.py,0,
+examples/javascript/js_example/views.py,0,
+examples/celery/src/task_app/__init__.py,0,
+examples/celery/src/task_app/views.py,0,
+examples/celery/src/task_app/tasks.py,0,
+examples/tutorial/flaskr/auth.py,1,load_logged_in_user (line 32)
+examples/tutorial/flaskr/__init__.py,0,
+examples/tutorial/flaskr/blog.py,1,create (line 60)
+examples/tutorial/flaskr/db.py,0,
+src/flask/cli.py,1,_path_is_ancestor (line 691)
+src/flask/sessions.py,0,
+src/flask/templating.py,0,
+src/flask/ctx.py,1,__getattr__ (line 528)
+src/flask/config.py,0,
+src/flask/__init__.py,0,
+src/flask/helpers.py,0,
+src/flask/blueprints.py,0,
+src/flask/wrappers.py,0,
+src/flask/signals.py,0,
+src/flask/testing.py,1,json_dumps (line 88)
+src/flask/__main__.py,0,
+src/flask/app.py,1,open_instance_resource (line 445)
+src/flask/views.py,0,
+src/flask/debughelpers.py,1,UnexpectedUnicodeError (line 17)
+src/flask/typing.py,0,
+src/flask/logging.py,0,
+src/flask/globals.py,1,__getattr__ (line 65)
+src/flask/json/provider.py,0,
+src/flask/json/__init__.py,0,
+src/flask/json/tag.py,0,
+src/flask/sansio/blueprints.py,0,
+src/flask/sansio/app.py,1,shell_context_processor (line 858)
+src/flask/sansio/scaffold.py,1,patch (line 335)

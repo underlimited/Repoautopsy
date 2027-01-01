@@ -1,0 +1,1089 @@
+path,author,commits,share
+docs/conf.py,David Lord,37,47.4
+docs/conf.py,Armin Ronacher,23,29.5
+docs/conf.py,Grey Li,4,5.1
+docs/conf.py,Kenneth Reitz,3,3.8
+docs/conf.py,chengkang,2,2.6
+docs/conf.py,skeuomorf,1,1.3
+docs/conf.py,Joe Friedl,1,1.3
+docs/conf.py,Daniel Neuhäuser,1,1.3
+docs/conf.py,Parkayun,1,1.3
+docs/conf.py,Markus Unterwaditzer,1,1.3
+docs/conf.py,Adam Chainz,1,1.3
+docs/conf.py,Ondřej Nový,1,1.3
+docs/conf.py,Jeff Widman,1,1.3
+docs/conf.py,Static,1,1.3
+tests/test_apps/blueprintapp/__init__.py,Armin Ronacher,4,50.0
+tests/test_apps/blueprintapp/__init__.py,David Lord,2,25.0
+tests/test_apps/blueprintapp/__init__.py,Markus Unterwaditzer,1,12.5
+tests/test_apps/blueprintapp/__init__.py,David Baumgold,1,12.5
+tests/test_apps/blueprintapp/apps/__init__.py,Armin Ronacher,2,66.7
+tests/test_apps/blueprintapp/apps/__init__.py,Markus Unterwaditzer,1,33.3
+tests/test_apps/blueprintapp/apps/admin/__init__.py,Armin Ronacher,3,50.0
+tests/test_apps/blueprintapp/apps/admin/__init__.py,Markus Unterwaditzer,1,16.7
+tests/test_apps/blueprintapp/apps/admin/__init__.py,David Baumgold,1,16.7
+tests/test_apps/blueprintapp/apps/admin/__init__.py,David Lord,1,16.7
+tests/test_apps/blueprintapp/apps/frontend/__init__.py,Armin Ronacher,4,57.1
+tests/test_apps/blueprintapp/apps/frontend/__init__.py,Markus Unterwaditzer,1,14.3
+tests/test_apps/blueprintapp/apps/frontend/__init__.py,David Baumgold,1,14.3
+tests/test_apps/blueprintapp/apps/frontend/__init__.py,David Lord,1,14.3
+tests/test_apps/subdomaintestmodule/__init__.py,Armin Ronacher,2,33.3
+tests/test_apps/subdomaintestmodule/__init__.py,David Lord,2,33.3
+tests/test_apps/subdomaintestmodule/__init__.py,Markus Unterwaditzer,1,16.7
+tests/test_apps/subdomaintestmodule/__init__.py,David Baumgold,1,16.7
+tests/test_appctx.py,David Lord,16,35.6
+tests/test_appctx.py,Markus Unterwaditzer,8,17.8
+tests/test_appctx.py,Armin Ronacher,6,13.3
+tests/test_appctx.py,Daniel Neuhäuser,3,6.7
+tests/test_appctx.py,Thomas Waldmann,2,4.4
+tests/test_appctx.py,Dilan Coss,2,4.4
+tests/test_appctx.py,Ron DuPlain,1,2.2
+tests/test_appctx.py,Petr Zemek,1,2.2
+tests/test_appctx.py,Parkayun,1,2.2
+tests/test_appctx.py,Martijn Pieters,1,2.2
+tests/test_appctx.py,ThiefMaster,1,2.2
+tests/test_appctx.py,Christian Stade-Schuldt,1,2.2
+tests/test_appctx.py,Bijan Vakili,1,2.2
+tests/test_appctx.py,David Baumgold,1,2.2
+tests/test_basic.py,David Lord,66,33.2
+tests/test_basic.py,Armin Ronacher,34,17.1
+tests/test_basic.py,Markus Unterwaditzer,19,9.5
+tests/test_basic.py,Daniel Neuhäuser,7,3.5
+tests/test_basic.py,Ron DuPlain,6,3.0
+tests/test_basic.py,Thomas Waldmann,5,2.5
+tests/test_basic.py,Diggory Blake,3,1.5
+tests/test_basic.py,pgjones,3,1.5
+tests/test_basic.py,Mikael Åhlén,2,1.0
+tests/test_basic.py,Christian Stade-Schuldt,2,1.0
+tests/test_basic.py,Joshua Bronson,2,1.0
+tests/test_basic.py,Grey Li,2,1.0
+tests/test_basic.py,James Saryerwinnie,1,0.5
+tests/test_basic.py,ekoka,1,0.5
+tests/test_basic.py,Serge S. Koval,1,0.5
+tests/test_basic.py,Daniel Richman,1,0.5
+tests/test_basic.py,Alexis Svinartchouk,1,0.5
+tests/test_basic.py,Mihir Singh,1,0.5
+tests/test_basic.py,Paulo Bu,1,0.5
+tests/test_basic.py,Gilman Callsen,1,0.5
+tests/test_basic.py,Marc Abramowitz,1,0.5
+tests/test_basic.py,Michael Hall,1,0.5
+tests/test_basic.py,Parkayun,1,0.5
+tests/test_basic.py,Chris Rebert,1,0.5
+tests/test_basic.py,Brandon Sandrowicz,1,0.5
+tests/test_basic.py,Jimmy McCarthy,1,0.5
+tests/test_basic.py,Christian Becker,1,0.5
+tests/test_basic.py,Miguel Grinberg,1,0.5
+tests/test_basic.py,Reuven,1,0.5
+tests/test_basic.py,Steven Loria,1,0.5
+tests/test_basic.py,jphilipsen05,1,0.5
+tests/test_basic.py,dawran6,1,0.5
+tests/test_basic.py,Andrew Arendt,1,0.5
+tests/test_basic.py,Josh Rowe,1,0.5
+tests/test_basic.py,Hsiaoming Yang,1,0.5
+tests/test_basic.py,jab,1,0.5
+tests/test_basic.py,Nina Zakharenko,1,0.5
+tests/test_basic.py,William Horton,1,0.5
+tests/test_basic.py,Fadhel_Chaabane,1,0.5
+tests/test_basic.py,David Baumgold,1,0.5
+tests/test_basic.py,Frankie Liu,1,0.5
+tests/test_basic.py,Eruvanos,1,0.5
+tests/test_basic.py,vorelq,1,0.5
+tests/test_basic.py,Pete Beardmore,1,0.5
+tests/test_basic.py,Daniel Pope,1,0.5
+tests/test_basic.py,John Zeringue,1,0.5
+tests/test_basic.py,Jon S. Stumpf,1,0.5
+tests/test_basic.py,Elad Moshe,1,0.5
+tests/test_basic.py,Anthony Sottile,1,0.5
+tests/test_basic.py,raymond-devries,1,0.5
+tests/test_basic.py,Marc Hernandez Cabot,1,0.5
+tests/test_basic.py,frostming,1,0.5
+tests/test_basic.py,Christopher Nguyen,1,0.5
+tests/test_basic.py,Bogdan Opanchuk,1,0.5
+tests/test_basic.py,Mathurshan Vimalesvaran,1,0.5
+tests/test_basic.py,brettlangdon,1,0.5
+tests/test_basic.py,Qingpeng Li,1,0.5
+tests/test_basic.py,Kevin Kirsche,1,0.5
+tests/test_basic.py,James Addison,1,0.5
+tests/test_basic.py,lkk7,1,0.5
+tests/test_blueprints.py,David Lord,22,25.6
+tests/test_blueprints.py,Armin Ronacher,9,10.5
+tests/test_blueprints.py,Markus Unterwaditzer,9,10.5
+tests/test_blueprints.py,Randy Liou,8,9.3
+tests/test_blueprints.py,pgjones,8,9.3
+tests/test_blueprints.py,Daniel Neuhäuser,5,5.8
+tests/test_blueprints.py,Ron DuPlain,4,4.7
+tests/test_blueprints.py,Thomas Waldmann,4,4.7
+tests/test_blueprints.py,Kenneth Reitz,2,2.3
+tests/test_blueprints.py,Christian Stade-Schuldt,2,2.3
+tests/test_blueprints.py,Wouter Van Hemel,1,1.2
+tests/test_blueprints.py,Parkayun,1,1.2
+tests/test_blueprints.py,Reuven,1,1.2
+tests/test_blueprints.py,Caratpine,1,1.2
+tests/test_blueprints.py,ThiefMaster,1,1.2
+tests/test_blueprints.py,Hsiaoming Yang,1,1.2
+tests/test_blueprints.py,David Baumgold,1,1.2
+tests/test_blueprints.py,Jon S. Stumpf,1,1.2
+tests/test_blueprints.py,Grey Li,1,1.2
+tests/test_blueprints.py,Matthias Paulsen,1,1.2
+tests/test_blueprints.py,Josh Michael Karamuth,1,1.2
+tests/test_blueprints.py,Evgeny Mozhaev,1,1.2
+tests/test_blueprints.py,kadai0308,1,1.2
+tests/test_config.py,David Lord,15,25.4
+tests/test_config.py,Markus Unterwaditzer,12,20.3
+tests/test_config.py,Armin Ronacher,6,10.2
+tests/test_config.py,Daniel Neuhäuser,6,10.2
+tests/test_config.py,Thomas Waldmann,3,5.1
+tests/test_config.py,Ron DuPlain,2,3.4
+tests/test_config.py,Dave Shawley,2,3.4
+tests/test_config.py,Matt Wright,2,3.4
+tests/test_config.py,pgjones,2,3.4
+tests/test_config.py,Karol Kuczmarski,1,1.7
+tests/test_config.py,defuz,1,1.7
+tests/test_config.py,Parkayun,1,1.7
+tests/test_config.py,Timo Furrer,1,1.7
+tests/test_config.py,Reuven,1,1.7
+tests/test_config.py,David Baumgold,1,1.7
+tests/test_config.py,Jon S. Stumpf,1,1.7
+tests/test_config.py,Stanislav Bushuev,1,1.7
+tests/test_config.py,AntoineMath,1,1.7
+tests/test_helpers.py,David Lord,40,24.5
+tests/test_helpers.py,Armin Ronacher,33,20.2
+tests/test_helpers.py,Markus Unterwaditzer,14,8.6
+tests/test_helpers.py,Ron DuPlain,7,4.3
+tests/test_helpers.py,Eugene M. Kim,6,3.7
+tests/test_helpers.py,Thomas Waldmann,5,3.1
+tests/test_helpers.py,Daniel Neuhäuser,5,3.1
+tests/test_helpers.py,Keyan Pishdadian,4,2.5
+tests/test_helpers.py,MikeTheReader,4,2.5
+tests/test_helpers.py,RamiC,2,1.2
+tests/test_helpers.py,Antonio Larrosa,2,1.2
+tests/test_helpers.py,Christian Stade-Schuldt,2,1.2
+tests/test_helpers.py,Jeffrey Finkelstein,1,0.6
+tests/test_helpers.py,Dave Shawley,1,0.6
+tests/test_helpers.py,Christoph Heer,1,0.6
+tests/test_helpers.py,Max Countryman,1,0.6
+tests/test_helpers.py,Chason Chaffin,1,0.6
+tests/test_helpers.py,Michael Bikovitsky,1,0.6
+tests/test_helpers.py,Parkayun,1,0.6
+tests/test_helpers.py,Ben Jones,1,0.6
+tests/test_helpers.py,Jeff Widman,1,0.6
+tests/test_helpers.py,Shipeng Feng,1,0.6
+tests/test_helpers.py,David Hou,1,0.6
+tests/test_helpers.py,James Farrington,1,0.6
+tests/test_helpers.py,Dan Sully,1,0.6
+tests/test_helpers.py,Giampaolo Eusebi,1,0.6
+tests/test_helpers.py,Prachi Shirish Khadke,1,0.6
+tests/test_helpers.py,Nathan Land,1,0.6
+tests/test_helpers.py,Roman,1,0.6
+tests/test_helpers.py,Joël Charles,1,0.6
+tests/test_helpers.py,Alex Kahan,1,0.6
+tests/test_helpers.py,Jiri Kuncar,1,0.6
+tests/test_helpers.py,Hsiaoming Yang,1,0.6
+tests/test_helpers.py,ThiefMaster,1,0.6
+tests/test_helpers.py,Adrian Moennich,1,0.6
+tests/test_helpers.py,fphonor,1,0.6
+tests/test_helpers.py,Matt Robenolt,1,0.6
+tests/test_helpers.py,Ignasi Bosch,1,0.6
+tests/test_helpers.py,garenchan,1,0.6
+tests/test_helpers.py,David Baumgold,1,0.6
+tests/test_helpers.py,icreatedanaccount,1,0.6
+tests/test_helpers.py,EtiennePelletier,1,0.6
+tests/test_helpers.py,Daniel Pope,1,0.6
+tests/test_helpers.py,Jon S. Stumpf,1,0.6
+tests/test_helpers.py,Anthony Sottile,1,0.6
+tests/test_helpers.py,Fernanda Guimarães,1,0.6
+tests/test_helpers.py,Martin Thoma,1,0.6
+tests/test_helpers.py,Paul Sanders,1,0.6
+tests/test_helpers.py,Tim Hoagland,1,0.6
+tests/test_helpers.py,dzcode,1,0.6
+tests/test_helpers.py,pgjones,1,0.6
+tests/test_regression.py,Markus Unterwaditzer,10,31.2
+tests/test_regression.py,David Lord,9,28.1
+tests/test_regression.py,Armin Ronacher,5,15.6
+tests/test_regression.py,Christian Stade-Schuldt,2,6.2
+tests/test_regression.py,Ron DuPlain,1,3.1
+tests/test_regression.py,Thomas Waldmann,1,3.1
+tests/test_regression.py,Daniel Neuhäuser,1,3.1
+tests/test_regression.py,Parkayun,1,3.1
+tests/test_regression.py,David Baumgold,1,3.1
+tests/test_regression.py,Jon S. Stumpf,1,3.1
+tests/test_reqctx.py,David Lord,16,35.6
+tests/test_reqctx.py,Markus Unterwaditzer,8,17.8
+tests/test_reqctx.py,Daniel Neuhäuser,4,8.9
+tests/test_reqctx.py,Thomas Waldmann,2,4.4
+tests/test_reqctx.py,Rene A. Zelaya,2,4.4
+tests/test_reqctx.py,Jarek Piórkowski,2,4.4
+tests/test_reqctx.py,Armin Ronacher,1,2.2
+tests/test_reqctx.py,Parkayun,1,2.2
+tests/test_reqctx.py,Martijn Pieters,1,2.2
+tests/test_reqctx.py,Reuven,1,2.2
+tests/test_reqctx.py,Christian Stade-Schuldt,1,2.2
+tests/test_reqctx.py,Dave Chevell,1,2.2
+tests/test_reqctx.py,David Baumgold,1,2.2
+tests/test_reqctx.py,Daniel Pope,1,2.2
+tests/test_reqctx.py,Jon S. Stumpf,1,2.2
+tests/test_reqctx.py,Doron Horwitz,1,2.2
+tests/test_reqctx.py,pre-commit-ci[bot],1,2.2
+tests/test_signals.py,David Lord,10,25.6
+tests/test_signals.py,Markus Unterwaditzer,8,20.5
+tests/test_signals.py,Alexander Pantyukhin,6,15.4
+tests/test_signals.py,Armin Ronacher,4,10.3
+tests/test_signals.py,Daniel Neuhäuser,3,7.7
+tests/test_signals.py,Thomas Waldmann,2,5.1
+tests/test_signals.py,Paulo Poiati,1,2.6
+tests/test_signals.py,Davide Ceretti,1,2.6
+tests/test_signals.py,Petr Zemek,1,2.6
+tests/test_signals.py,Parkayun,1,2.6
+tests/test_signals.py,Christian Stade-Schuldt,1,2.6
+tests/test_signals.py,David Baumgold,1,2.6
+tests/test_subclassing.py,David Lord,8,32.0
+tests/test_subclassing.py,Markus Unterwaditzer,7,28.0
+tests/test_subclassing.py,Daniel Neuhäuser,4,16.0
+tests/test_subclassing.py,Thomas Waldmann,2,8.0
+tests/test_subclassing.py,Armin Ronacher,1,4.0
+tests/test_subclassing.py,Finbarr O'Callaghan,1,4.0
+tests/test_subclassing.py,Parkayun,1,4.0
+tests/test_subclassing.py,David Baumgold,1,4.0
+tests/test_templating.py,David Lord,13,24.1
+tests/test_templating.py,Markus Unterwaditzer,11,20.4
+tests/test_templating.py,Armin Ronacher,7,13.0
+tests/test_templating.py,Daniel Neuhäuser,4,7.4
+tests/test_templating.py,Ron DuPlain,2,3.7
+tests/test_templating.py,defuz,2,3.7
+tests/test_templating.py,Dave Barker,2,3.7
+tests/test_templating.py,Christian Stade-Schuldt,2,3.7
+tests/test_templating.py,Dmitry Shevchenko,1,1.9
+tests/test_templating.py,Thomas Waldmann,1,1.9
+tests/test_templating.py,Petr Zemek,1,1.9
+tests/test_templating.py,Parkayun,1,1.9
+tests/test_templating.py,ThiefMaster,1,1.9
+tests/test_templating.py,Alan Hamlett,1,1.9
+tests/test_templating.py,David Baumgold,1,1.9
+tests/test_templating.py,Jon S. Stumpf,1,1.9
+tests/test_templating.py,Grey Li,1,1.9
+tests/test_templating.py,pgjones,1,1.9
+tests/test_templating.py,kadai0308,1,1.9
+tests/test_testing.py,David Lord,30,36.1
+tests/test_testing.py,Armin Ronacher,13,15.7
+tests/test_testing.py,Markus Unterwaditzer,9,10.8
+tests/test_testing.py,Daniel Neuhäuser,7,8.4
+tests/test_testing.py,Thomas Waldmann,4,4.8
+tests/test_testing.py,Adam Byrtek,3,3.6
+tests/test_testing.py,Christian Stade-Schuldt,2,2.4
+tests/test_testing.py,Daniel Pope,2,2.4
+tests/test_testing.py,Michał Bartoszkiewicz,1,1.2
+tests/test_testing.py,Ron DuPlain,1,1.2
+tests/test_testing.py,Priit Laes,1,1.2
+tests/test_testing.py,Parkayun,1,1.2
+tests/test_testing.py,Ivan Velichko,1,1.2
+tests/test_testing.py,Reuven,1,1.2
+tests/test_testing.py,Michael Recachinas,1,1.2
+tests/test_testing.py,David Baumgold,1,1.2
+tests/test_testing.py,Fantix King,1,1.2
+tests/test_testing.py,Jon S. Stumpf,1,1.2
+tests/test_testing.py,Elad Moshe,1,1.2
+tests/test_testing.py,pgjones,1,1.2
+tests/test_testing.py,lkk7,1,1.2
+tests/test_views.py,David Lord,10,31.2
+tests/test_views.py,Markus Unterwaditzer,8,25.0
+tests/test_views.py,Armin Ronacher,3,9.4
+tests/test_views.py,Thomas Waldmann,2,6.2
+tests/test_views.py,Christian Stade-Schuldt,2,6.2
+tests/test_views.py,Mitchell Peabody,1,3.1
+tests/test_views.py,Daniel Neuhäuser,1,3.1
+tests/test_views.py,Parkayun,1,3.1
+tests/test_views.py,Antoine Catton,1,3.1
+tests/test_views.py,kaveh,1,3.1
+tests/test_views.py,David Baumgold,1,3.1
+tests/test_views.py,LeeW,1,3.1
+tests/conftest.py,David Lord,18,56.2
+tests/conftest.py,Markus Unterwaditzer,7,21.9
+tests/conftest.py,Petr Zemek,1,3.1
+tests/conftest.py,Parkayun,1,3.1
+tests/conftest.py,bovarysme,1,3.1
+tests/conftest.py,Christian Stade-Schuldt,1,3.1
+tests/conftest.py,Chuan Ma,1,3.1
+tests/conftest.py,David Baumgold,1,3.1
+tests/conftest.py,Michał Górny,1,3.1
+tests/test_instance_config.py,David Lord,14,70.0
+tests/test_instance_config.py,Markus Unterwaditzer,2,10.0
+tests/test_instance_config.py,Parkayun,1,5.0
+tests/test_instance_config.py,David Baumgold,1,5.0
+tests/test_instance_config.py,Jon S. Stumpf,1,5.0
+tests/test_instance_config.py,Evgeny Prigorodov,1,5.0
+tests/test_user_error_handler.py,David Lord,8,40.0
+tests/test_user_error_handler.py,cerickson,2,10.0
+tests/test_user_error_handler.py,Phil Schaf,1,5.0
+tests/test_user_error_handler.py,Markus Unterwaditzer,1,5.0
+tests/test_user_error_handler.py,Joshua Carp,1,5.0
+tests/test_user_error_handler.py,Florian Sachs,1,5.0
+tests/test_user_error_handler.py,Christian Stade-Schuldt,1,5.0
+tests/test_user_error_handler.py,Jimmy Jia,1,5.0
+tests/test_user_error_handler.py,David Baumgold,1,5.0
+tests/test_user_error_handler.py,Jon S. Stumpf,1,5.0
+tests/test_user_error_handler.py,jackwardell,1,5.0
+tests/test_user_error_handler.py,Qingpeng Li,1,5.0
+tests/test_apps/cliapp/__init__.py,Jannis Leidel,1,100.0
+tests/test_apps/cliapp/app.py,David Lord,2,50.0
+tests/test_apps/cliapp/app.py,Jannis Leidel,1,25.0
+tests/test_apps/cliapp/app.py,David Baumgold,1,25.0
+tests/test_apps/cliapp/multiapp.py,David Lord,2,50.0
+tests/test_apps/cliapp/multiapp.py,Jannis Leidel,1,25.0
+tests/test_apps/cliapp/multiapp.py,David Baumgold,1,25.0
+tests/test_cli.py,David Lord,39,47.6
+tests/test_cli.py,Hendrik Makait,4,4.9
+tests/test_cli.py,Grey Li,3,3.7
+tests/test_cli.py,Armin Ronacher,2,2.4
+tests/test_cli.py,Hyunchel Kim,2,2.4
+tests/test_cli.py,Anton Sarukhanov,2,2.4
+tests/test_cli.py,Kiss György,2,2.4
+tests/test_cli.py,Daniel Pope,2,2.4
+tests/test_cli.py,Jannis Leidel,1,1.2
+tests/test_cli.py,dataforger,1,1.2
+tests/test_cli.py,jphilipsen05,1,1.2
+tests/test_cli.py,Josiah Philipsen,1,1.2
+tests/test_cli.py,Nate Prewitt,1,1.2
+tests/test_cli.py,Paul Brown,1,1.2
+tests/test_cli.py,Sven-Hendrik Haase,1,1.2
+tests/test_cli.py,Ed Brannin,1,1.2
+tests/test_cli.py,Christian Stade-Schuldt,1,1.2
+tests/test_cli.py,Miguel Grinberg,1,1.2
+tests/test_cli.py,Briehan Lombaard,1,1.2
+tests/test_cli.py,ThiefMaster,1,1.2
+tests/test_cli.py,garenchan,1,1.2
+tests/test_cli.py,David Baumgold,1,1.2
+tests/test_cli.py,Adarsh Sharma,1,1.2
+tests/test_cli.py,Anthony Plunkett,1,1.2
+tests/test_cli.py,cslecrone,1,1.2
+tests/test_cli.py,Jon S. Stumpf,1,1.2
+tests/test_cli.py,Martin Thoma,1,1.2
+tests/test_cli.py,Adrian Moennich,1,1.2
+tests/test_cli.py,Danny Sepler,1,1.2
+tests/test_cli.py,Rohan salwan,1,1.2
+tests/test_cli.py,na2shell,1,1.2
+tests/test_cli.py,James Warne,1,1.2
+tests/test_cli.py,Tony Huang,1,1.2
+tests/test_cli.py,Michał Górny,1,1.2
+tests/test_apps/cliapp/importerrorapp.py,David Lord,2,50.0
+tests/test_apps/cliapp/importerrorapp.py,Paul Brown,1,25.0
+tests/test_apps/cliapp/importerrorapp.py,David Baumgold,1,25.0
+tests/test_apps/cliapp/factory.py,David Lord,5,71.4
+tests/test_apps/cliapp/factory.py,Hendrik Makait,1,14.3
+tests/test_apps/cliapp/factory.py,David Baumgold,1,14.3
+tests/test_json_tag.py,David Lord,8,66.7
+tests/test_json_tag.py,Nick Pope,1,8.3
+tests/test_json_tag.py,David Baumgold,1,8.3
+tests/test_json_tag.py,Jon S. Stumpf,1,8.3
+tests/test_json_tag.py,Grey Li,1,8.3
+tests/test_apps/helloworld/hello.py,Miguel Grinberg,1,50.0
+tests/test_apps/helloworld/hello.py,David Baumgold,1,50.0
+tests/test_apps/helloworld/wsgi.py,Miguel Grinberg,1,50.0
+tests/test_apps/helloworld/wsgi.py,Jon S. Stumpf,1,50.0
+tests/test_apps/cliapp/inner1/__init__.py,David Lord,1,100.0
+tests/test_apps/cliapp/inner1/inner2/__init__.py,David Lord,1,100.0
+tests/test_apps/cliapp/inner1/inner2/flask.py,David Lord,1,100.0
+tests/test_logging.py,David Lord,11,78.6
+tests/test_logging.py,Camilo,2,14.3
+tests/test_logging.py,David Baumgold,1,7.1
+examples/tutorial/flaskr/__init__.py,David Lord,3,60.0
+examples/tutorial/flaskr/__init__.py,David Baumgold,1,20.0
+examples/tutorial/flaskr/__init__.py,Markus Heidelberg,1,20.0
+examples/tutorial/flaskr/auth.py,David Lord,6,75.0
+examples/tutorial/flaskr/auth.py,David Baumgold,1,12.5
+examples/tutorial/flaskr/auth.py,Angeline,1,12.5
+examples/tutorial/flaskr/blog.py,David Lord,6,85.7
+examples/tutorial/flaskr/blog.py,David Baumgold,1,14.3
+examples/tutorial/flaskr/db.py,David Lord,4,80.0
+examples/tutorial/flaskr/db.py,David Baumgold,1,20.0
+examples/tutorial/tests/conftest.py,David Lord,3,75.0
+examples/tutorial/tests/conftest.py,David Baumgold,1,25.0
+examples/tutorial/tests/test_auth.py,David Lord,3,60.0
+examples/tutorial/tests/test_auth.py,David Baumgold,1,20.0
+examples/tutorial/tests/test_auth.py,Elahi-cs,1,20.0
+examples/tutorial/tests/test_blog.py,David Lord,3,75.0
+examples/tutorial/tests/test_blog.py,David Baumgold,1,25.0
+examples/tutorial/tests/test_db.py,David Lord,3,60.0
+examples/tutorial/tests/test_db.py,David Baumgold,1,20.0
+examples/tutorial/tests/test_db.py,Anthony Sottile,1,20.0
+examples/tutorial/tests/test_factory.py,David Lord,1,50.0
+examples/tutorial/tests/test_factory.py,David Baumgold,1,50.0
+examples/javascript/js_example/__init__.py,David Lord,5,100.0
+examples/javascript/js_example/views.py,David Lord,6,85.7
+examples/javascript/js_example/views.py,David Baumgold,1,14.3
+examples/javascript/tests/conftest.py,David Lord,1,50.0
+examples/javascript/tests/conftest.py,David Baumgold,1,50.0
+examples/javascript/tests/test_js_example.py,David Lord,4,80.0
+examples/javascript/tests/test_js_example.py,David Baumgold,1,20.0
+src/flask/__init__.py,David Lord,81,51.6
+src/flask/__init__.py,Armin Ronacher,49,31.2
+src/flask/__init__.py,Markus Unterwaditzer,9,5.7
+src/flask/__init__.py,Justin Quick,2,1.3
+src/flask/__init__.py,pgjones,2,1.3
+src/flask/__init__.py,Simon Sapin,1,0.6
+src/flask/__init__.py,Paulo Poiati,1,0.6
+src/flask/__init__.py,Daniel Neuhäuser,1,0.6
+src/flask/__init__.py,Parkayun,1,0.6
+src/flask/__init__.py,ThiefMaster,1,0.6
+src/flask/__init__.py,Alexander Pantyukhin,1,0.6
+src/flask/__init__.py,Clenimar Filemon,1,0.6
+src/flask/__init__.py,Gabriel Saldanha,1,0.6
+src/flask/__init__.py,David Baumgold,1,0.6
+src/flask/__init__.py,brettlangdon,1,0.6
+src/flask/__init__.py,Tim Hoagland,1,0.6
+src/flask/__init__.py,dzcode,1,0.6
+src/flask/__init__.py,Isaac Woodruff,1,0.6
+src/flask/__init__.py,Lucas Werkmeister,1,0.6
+src/flask/__main__.py,David Lord,6,54.5
+src/flask/__main__.py,Armin Ronacher,2,18.2
+src/flask/__main__.py,Miguel Grinberg,1,9.1
+src/flask/__main__.py,Parkayun,1,9.1
+src/flask/__main__.py,David Baumgold,1,9.1
+src/flask/cli.py,David Lord,73,39.5
+src/flask/cli.py,Armin Ronacher,31,16.8
+src/flask/cli.py,Grey Li,8,4.3
+src/flask/cli.py,Hendrik Makait,6,3.2
+src/flask/cli.py,Markus Unterwaditzer,3,1.6
+src/flask/cli.py,Miguel Grinberg,3,1.6
+src/flask/cli.py,RamiC,2,1.1
+src/flask/cli.py,Kiss György,2,1.1
+src/flask/cli.py,Sven-Hendrik Haase,2,1.1
+src/flask/cli.py,Hsiaoming Yang,2,1.1
+src/flask/cli.py,Bruno Rocha,2,1.1
+src/flask/cli.py,ThiefMaster,2,1.1
+src/flask/cli.py,garenchan,2,1.1
+src/flask/cli.py,Erik Rose,1,0.5
+src/flask/cli.py,Marc Schlaich,1,0.5
+src/flask/cli.py,Petr Zemek,1,0.5
+src/flask/cli.py,defuz,1,0.5
+src/flask/cli.py,Parkayun,1,0.5
+src/flask/cli.py,GunWoo Choi,1,0.5
+src/flask/cli.py,Yoav Ram,1,0.5
+src/flask/cli.py,jphilipsen05,1,0.5
+src/flask/cli.py,Josiah Philipsen,1,0.5
+src/flask/cli.py,Nate Prewitt,1,0.5
+src/flask/cli.py,Michael Recachinas,1,0.5
+src/flask/cli.py,Clenimar Filemon,1,0.5
+src/flask/cli.py,Paul Brown,1,0.5
+src/flask/cli.py,Ed Brannin,1,0.5
+src/flask/cli.py,Kenneth Reitz,1,0.5
+src/flask/cli.py,Junior Báez,1,0.5
+src/flask/cli.py,Roy Crihfield,1,0.5
+src/flask/cli.py,Briehan Lombaard,1,0.5
+src/flask/cli.py,Suraj Chafle,1,0.5
+src/flask/cli.py,Gabriel Saldanha,1,0.5
+src/flask/cli.py,Rohan Talip,1,0.5
+src/flask/cli.py,Dilan Coss,1,0.5
+src/flask/cli.py,David Baumgold,1,0.5
+src/flask/cli.py,DamianSkrzypczak,1,0.5
+src/flask/cli.py,EtiennePelletier,1,0.5
+src/flask/cli.py,Adarsh Sharma,1,0.5
+src/flask/cli.py,Daniel Pope,1,0.5
+src/flask/cli.py,Sang Min Park,1,0.5
+src/flask/cli.py,cslecrone,1,0.5
+src/flask/cli.py,Jon S. Stumpf,1,0.5
+src/flask/cli.py,Abhinav Sagar,1,0.5
+src/flask/cli.py,Nils Philippsen,1,0.5
+src/flask/cli.py,ongopongo,1,0.5
+src/flask/cli.py,pgjones,1,0.5
+src/flask/cli.py,Adrian Moennich,1,0.5
+src/flask/cli.py,Rohan salwan,1,0.5
+src/flask/cli.py,na2shell,1,0.5
+src/flask/cli.py,Henry Kobin,1,0.5
+src/flask/cli.py,K900,1,0.5
+src/flask/cli.py,Mickaël Guérin,1,0.5
+src/flask/cli.py,James Warne,1,0.5
+src/flask/cli.py,DailyDreaming,1,0.5
+src/flask/cli.py,hauntsaninja,1,0.5
+src/flask/cli.py,lizard,1,0.5
+src/flask/cli.py,Tony Huang,1,0.5
+src/flask/cli.py,bre-17387639,1,0.5
+src/flask/cli.py,George Waters,1,0.5
+src/flask/config.py,David Lord,19,27.5
+src/flask/config.py,Armin Ronacher,8,11.6
+src/flask/config.py,Daniel Neuhäuser,7,10.1
+src/flask/config.py,Aaron Kavlie,4,5.8
+src/flask/config.py,Thomas Waldmann,4,5.8
+src/flask/config.py,pgjones,4,5.8
+src/flask/config.py,Justin Quick,2,2.9
+src/flask/config.py,Matt Wright,2,2.9
+src/flask/config.py,Bryan Stitt,2,2.9
+src/flask/config.py,Jeff Weber,1,1.4
+src/flask/config.py,Ron DuPlain,1,1.4
+src/flask/config.py,Dave Shawley,1,1.4
+src/flask/config.py,defuz,1,1.4
+src/flask/config.py,Parkayun,1,1.4
+src/flask/config.py,Matthias Bussonnier,1,1.4
+src/flask/config.py,lord63,1,1.4
+src/flask/config.py,ThiefMaster,1,1.4
+src/flask/config.py,Jason Brazeal,1,1.4
+src/flask/config.py,Markus Unterwaditzer,1,1.4
+src/flask/config.py,Douglas Thor,1,1.4
+src/flask/config.py,David Baumgold,1,1.4
+src/flask/config.py,Jochen Kupperschmidt,1,1.4
+src/flask/config.py,Shanavas M,1,1.4
+src/flask/config.py,Karuna Tata,1,1.4
+src/flask/config.py,Thomas Rhines,1,1.4
+src/flask/config.py,AntoineMath,1,1.4
+src/flask/ctx.py,Armin Ronacher,40,35.1
+src/flask/ctx.py,David Lord,39,34.2
+src/flask/ctx.py,pgjones,4,3.5
+src/flask/ctx.py,Justin Quick,2,1.8
+src/flask/ctx.py,Kyle Wild,2,1.8
+src/flask/ctx.py,Thomas Waldmann,2,1.8
+src/flask/ctx.py,Daniel Neuhäuser,2,1.8
+src/flask/ctx.py,defuz,2,1.8
+src/flask/ctx.py,mvantellingen,1,0.9
+src/flask/ctx.py,Michał Bartoszkiewicz,1,0.9
+src/flask/ctx.py,Ron DuPlain,1,0.9
+src/flask/ctx.py,Matt Wright,1,0.9
+src/flask/ctx.py,Petr Zemek,1,0.9
+src/flask/ctx.py,Parkayun,1,0.9
+src/flask/ctx.py,Martijn Pieters,1,0.9
+src/flask/ctx.py,ThiefMaster,1,0.9
+src/flask/ctx.py,lord63,1,0.9
+src/flask/ctx.py,Adrian,1,0.9
+src/flask/ctx.py,Dave Chevell,1,0.9
+src/flask/ctx.py,Jarek Piórkowski,1,0.9
+src/flask/ctx.py,David Baumgold,1,0.9
+src/flask/ctx.py,Sebastian Jakubiak,1,0.9
+src/flask/ctx.py,Scott Crosby,1,0.9
+src/flask/ctx.py,Elad Moshe,1,0.9
+src/flask/ctx.py,Arnav Borborah,1,0.9
+src/flask/ctx.py,Marc Hernandez Cabot,1,0.9
+src/flask/ctx.py,Matthew Preble,1,0.9
+src/flask/ctx.py,Yourun-Proger,1,0.9
+src/flask/ctx.py,Stanislav Bushuev,1,0.9
+src/flask/debughelpers.py,David Lord,16,42.1
+src/flask/debughelpers.py,Armin Ronacher,11,28.9
+src/flask/debughelpers.py,Thomas Waldmann,2,5.3
+src/flask/debughelpers.py,Daniel Neuhäuser,2,5.3
+src/flask/debughelpers.py,pgjones,2,5.3
+src/flask/debughelpers.py,Guriec Corbel,1,2.6
+src/flask/debughelpers.py,Mieszko,1,2.6
+src/flask/debughelpers.py,Parkayun,1,2.6
+src/flask/debughelpers.py,David Baumgold,1,2.6
+src/flask/debughelpers.py,Grey Li,1,2.6
+src/flask/globals.py,David Lord,14,46.7
+src/flask/globals.py,Armin Ronacher,8,26.7
+src/flask/globals.py,pgjones,2,6.7
+src/flask/globals.py,Justin Quick,1,3.3
+src/flask/globals.py,Daniel Neuhäuser,1,3.3
+src/flask/globals.py,Parkayun,1,3.3
+src/flask/globals.py,David Baumgold,1,3.3
+src/flask/globals.py,Stanislav Bushuev,1,3.3
+src/flask/globals.py,Philipp Rohde,1,3.3
+src/flask/helpers.py,David Lord,80,27.2
+src/flask/helpers.py,Armin Ronacher,76,25.9
+src/flask/helpers.py,Ron DuPlain,13,4.4
+src/flask/helpers.py,pgjones,10,3.4
+src/flask/helpers.py,Markus Unterwaditzer,9,3.1
+src/flask/helpers.py,Thomas Waldmann,6,2.0
+src/flask/helpers.py,defuz,6,2.0
+src/flask/helpers.py,Daniel Neuhäuser,4,1.4
+src/flask/helpers.py,Antonio Larrosa,4,1.4
+src/flask/helpers.py,Petr Zemek,3,1.0
+src/flask/helpers.py,Grey Li,3,1.0
+src/flask/helpers.py,Justin Quick,2,0.7
+src/flask/helpers.py,Simon Sapin,2,0.7
+src/flask/helpers.py,Ned Jackson Lovely,2,0.7
+src/flask/helpers.py,Priit Laes,2,0.7
+src/flask/helpers.py,Joshua Bronson,2,0.7
+src/flask/helpers.py,Thomas Schranz,1,0.3
+src/flask/helpers.py,Stephane Wirtel,1,0.3
+src/flask/helpers.py,jgraeme,1,0.3
+src/flask/helpers.py,Georg Brandl,1,0.3
+src/flask/helpers.py,Ivo Danihelka,1,0.3
+src/flask/helpers.py,Dag Odenhall,1,0.3
+src/flask/helpers.py,Sharoon Thomas,1,0.3
+src/flask/helpers.py,Dan Callahan,1,0.3
+src/flask/helpers.py,Steven Osborn,1,0.3
+src/flask/helpers.py,Thiago de Arruda,1,0.3
+src/flask/helpers.py,Dave Shawley,1,0.3
+src/flask/helpers.py,Christoph Heer,1,0.3
+src/flask/helpers.py,Marc Abramowitz,1,0.3
+src/flask/helpers.py,Massimo Santini,1,0.3
+src/flask/helpers.py,Mitchell Peabody,1,0.3
+src/flask/helpers.py,Max Countryman,1,0.3
+src/flask/helpers.py,Paulo Poiati,1,0.3
+src/flask/helpers.py,John Hobbs,1,0.3
+src/flask/helpers.py,Zachary Wright Heller,1,0.3
+src/flask/helpers.py,Carlos E. Garcia,1,0.3
+src/flask/helpers.py,Parkayun,1,0.3
+src/flask/helpers.py,Edward Z. Yang,1,0.3
+src/flask/helpers.py,Keyan Pishdadian,1,0.3
+src/flask/helpers.py,Christian Becker,1,0.3
+src/flask/helpers.py,lobeck,1,0.3
+src/flask/helpers.py,Timo Furrer,1,0.3
+src/flask/helpers.py,nivm,1,0.3
+src/flask/helpers.py,Shipeng Feng,1,0.3
+src/flask/helpers.py,David Hou,1,0.3
+src/flask/helpers.py,Dan Sully,1,0.3
+src/flask/helpers.py,Giampaolo Eusebi,1,0.3
+src/flask/helpers.py,Prachi Shirish Khadke,1,0.3
+src/flask/helpers.py,Roman,1,0.3
+src/flask/helpers.py,Bruno Thalmann,1,0.3
+src/flask/helpers.py,Joël Charles,1,0.3
+src/flask/helpers.py,Kim Blomqvist,1,0.3
+src/flask/helpers.py,rocambolesque,1,0.3
+src/flask/helpers.py,José Oliveira,1,0.3
+src/flask/helpers.py,ThiefMaster,1,0.3
+src/flask/helpers.py,Hsiaoming Yang,1,0.3
+src/flask/helpers.py,Matt Robenolt,1,0.3
+src/flask/helpers.py,Ignasi Bosch,1,0.3
+src/flask/helpers.py,garenchan,1,0.3
+src/flask/helpers.py,David Baumgold,1,0.3
+src/flask/helpers.py,RyanSquared,1,0.3
+src/flask/helpers.py,icreatedanaccount,1,0.3
+src/flask/helpers.py,Anthony Plunkett,1,0.3
+src/flask/helpers.py,Pete Beardmore,1,0.3
+src/flask/helpers.py,Ryan Thielke,1,0.3
+src/flask/helpers.py,Scott Crosby,1,0.3
+src/flask/helpers.py,Paul Butler,1,0.3
+src/flask/helpers.py,Jon S. Stumpf,1,0.3
+src/flask/helpers.py,Anthony Sottile,1,0.3
+src/flask/helpers.py,frostming,1,0.3
+src/flask/helpers.py,Frost Ming,1,0.3
+src/flask/helpers.py,yk396,1,0.3
+src/flask/helpers.py,Sebastian Höffner,1,0.3
+src/flask/helpers.py,Adrian Moennich,1,0.3
+src/flask/helpers.py,brettlangdon,1,0.3
+src/flask/helpers.py,Stanislav Bushuev,1,0.3
+src/flask/helpers.py,Tim Hoagland,1,0.3
+src/flask/helpers.py,dzcode,1,0.3
+src/flask/helpers.py,Ivan Sushkov,1,0.3
+src/flask/helpers.py,Dan Mirsky,1,0.3
+src/flask/helpers.py,Daniel Isaac,1,0.3
+src/flask/helpers.py,dependabot[bot],1,0.3
+src/flask/helpers.py,pre-commit-ci[bot],1,0.3
+src/flask/helpers.py,bre-17387639,1,0.3
+src/flask/helpers.py,David,1,0.3
+src/flask/helpers.py,Tero Vuotila,1,0.3
+src/flask/json/__init__.py,David Lord,28,35.9
+src/flask/json/__init__.py,Armin Ronacher,12,15.4
+src/flask/json/__init__.py,Daniel Neuhäuser,3,3.8
+src/flask/json/__init__.py,Thomas Waldmann,2,2.6
+src/flask/json/__init__.py,defuz,2,2.6
+src/flask/json/__init__.py,Jeff Widman,2,2.6
+src/flask/json/__init__.py,RamiC,2,2.6
+src/flask/json/__init__.py,Grey Li,2,2.6
+src/flask/json/__init__.py,Tomasz Kalkosiński,1,1.3
+src/flask/json/__init__.py,max demian,1,1.3
+src/flask/json/__init__.py,raimu,1,1.3
+src/flask/json/__init__.py,Gilman Callsen,1,1.3
+src/flask/json/__init__.py,Marc Abramowitz,1,1.3
+src/flask/json/__init__.py,Parkayun,1,1.3
+src/flask/json/__init__.py,Ben Jones,1,1.3
+src/flask/json/__init__.py,Markus Unterwaditzer,1,1.3
+src/flask/json/__init__.py,Steven Loria,1,1.3
+src/flask/json/__init__.py,ThiefMaster,1,1.3
+src/flask/json/__init__.py,Archie Roller,1,1.3
+src/flask/json/__init__.py,Nick Ficano,1,1.3
+src/flask/json/__init__.py,Hsiaoming Yang,1,1.3
+src/flask/json/__init__.py,asilversempirical,1,1.3
+src/flask/json/__init__.py,wangbing,1,1.3
+src/flask/json/__init__.py,Eugene M. Kim,1,1.3
+src/flask/json/__init__.py,David Baumgold,1,1.3
+src/flask/json/__init__.py,Eruvanos,1,1.3
+src/flask/json/__init__.py,huimingz,1,1.3
+src/flask/json/__init__.py,pgjones,1,1.3
+src/flask/json/__init__.py,default-303,1,1.3
+src/flask/json/__init__.py,olliemath,1,1.3
+src/flask/json/__init__.py,Rafael Zimmer,1,1.3
+src/flask/json/__init__.py,Stanislav Bushuev,1,1.3
+src/flask/json/__init__.py,Ties Jan Hefting,1,1.3
+src/flask/json/tag.py,David Lord,17,81.0
+src/flask/json/tag.py,Nick Pope,2,9.5
+src/flask/json/tag.py,David Baumgold,1,4.8
+src/flask/json/tag.py,pgjones,1,4.8
+src/flask/logging.py,David Lord,12,42.9
+src/flask/logging.py,Armin Ronacher,7,25.0
+src/flask/logging.py,pgjones,2,7.1
+src/flask/logging.py,florentx,1,3.6
+src/flask/logging.py,Daniel Neuhäuser,1,3.6
+src/flask/logging.py,Parkayun,1,3.6
+src/flask/logging.py,ning.xie,1,3.6
+src/flask/logging.py,David Baumgold,1,3.6
+src/flask/logging.py,Chris Zimmerman,1,3.6
+src/flask/logging.py,Stanislav Bushuev,1,3.6
+src/flask/sessions.py,David Lord,40,43.0
+src/flask/sessions.py,Armin Ronacher,22,23.7
+src/flask/sessions.py,Thomas Waldmann,3,3.2
+src/flask/sessions.py,Daniel Neuhäuser,2,2.2
+src/flask/sessions.py,enkore,1,1.1
+src/flask/sessions.py,max demian,1,1.1
+src/flask/sessions.py,Mihir Singh,1,1.1
+src/flask/sessions.py,Jakub Stasiak,1,1.1
+src/flask/sessions.py,Aaron Schumacher,1,1.1
+src/flask/sessions.py,Petr Zemek,1,1.1
+src/flask/sessions.py,defuz,1,1.1
+src/flask/sessions.py,Mieszko,1,1.1
+src/flask/sessions.py,Parkayun,1,1.1
+src/flask/sessions.py,Timo Furrer,1,1.1
+src/flask/sessions.py,ThiefMaster,1,1.1
+src/flask/sessions.py,Clenimar Filemon,1,1.1
+src/flask/sessions.py,Raphael Deem,1,1.1
+src/flask/sessions.py,Josh Rowe,1,1.1
+src/flask/sessions.py,José Oliveira,1,1.1
+src/flask/sessions.py,Nina Zakharenko,1,1.1
+src/flask/sessions.py,Fadhel_Chaabane,1,1.1
+src/flask/sessions.py,xtreak,1,1.1
+src/flask/sessions.py,David Baumgold,1,1.1
+src/flask/sessions.py,Doron Horwitz,1,1.1
+src/flask/sessions.py,Mathurshan Vimalesvaran,1,1.1
+src/flask/sessions.py,pgjones,1,1.1
+src/flask/sessions.py,uedvt359,1,1.1
+src/flask/sessions.py,Stanislav Bushuev,1,1.1
+src/flask/sessions.py,Kevin Kirsche,1,1.1
+src/flask/sessions.py,James Addison,1,1.1
+src/flask/signals.py,David Lord,9,31.0
+src/flask/signals.py,Armin Ronacher,8,27.6
+src/flask/signals.py,Petr Zemek,2,6.9
+src/flask/signals.py,Alexander Pantyukhin,2,6.9
+src/flask/signals.py,David Baumgold,2,6.9
+src/flask/signals.py,Paulo Poiati,1,3.4
+src/flask/signals.py,Daniel Neuhäuser,1,3.4
+src/flask/signals.py,max demian,1,3.4
+src/flask/signals.py,Parkayun,1,3.4
+src/flask/signals.py,Clenimar Filemon,1,3.4
+src/flask/signals.py,pgjones,1,3.4
+src/flask/templating.py,Armin Ronacher,22,36.1
+src/flask/templating.py,David Lord,15,24.6
+src/flask/templating.py,pgjones,5,8.2
+src/flask/templating.py,Alexander Pantyukhin,4,6.6
+src/flask/templating.py,Daniel Neuhäuser,2,3.3
+src/flask/templating.py,florentx,1,1.6
+src/flask/templating.py,Ali Afshar,1,1.6
+src/flask/templating.py,Dmitry Shevchenko,1,1.6
+src/flask/templating.py,Ralph Bean,1,1.6
+src/flask/templating.py,Thomas Waldmann,1,1.6
+src/flask/templating.py,Petr Zemek,1,1.6
+src/flask/templating.py,Parkayun,1,1.6
+src/flask/templating.py,Alan Hamlett,1,1.6
+src/flask/templating.py,David Baumgold,1,1.6
+src/flask/templating.py,Jon S. Stumpf,1,1.6
+src/flask/templating.py,Stefane Fermigier,1,1.6
+src/flask/templating.py,Stanislav Bushuev,1,1.6
+src/flask/templating.py,Yourun-Proger,1,1.6
+src/flask/testing.py,David Lord,43,49.4
+src/flask/testing.py,Armin Ronacher,14,16.1
+src/flask/testing.py,Adam Byrtek,3,3.4
+src/flask/testing.py,Daniel Pope,3,3.4
+src/flask/testing.py,Thomas Waldmann,2,2.3
+src/flask/testing.py,Markus Unterwaditzer,2,2.3
+src/flask/testing.py,pgjones,2,2.3
+src/flask/testing.py,Pedro Algarvio,1,1.1
+src/flask/testing.py,Michał Bartoszkiewicz,1,1.1
+src/flask/testing.py,Ron DuPlain,1,1.1
+src/flask/testing.py,Daniel Neuhäuser,1,1.1
+src/flask/testing.py,Paulo Bu,1,1.1
+src/flask/testing.py,Parkayun,1,1.1
+src/flask/testing.py,Ivan Velichko,1,1.1
+src/flask/testing.py,Benjamin Dopplinger,1,1.1
+src/flask/testing.py,Michael Recachinas,1,1.1
+src/flask/testing.py,Igor Kasianov,1,1.1
+src/flask/testing.py,Hsiaoming Yang,1,1.1
+src/flask/testing.py,David Baumgold,1,1.1
+src/flask/testing.py,Fantix King,1,1.1
+src/flask/testing.py,Jon S. Stumpf,1,1.1
+src/flask/testing.py,Stanislav Bushuev,1,1.1
+src/flask/testing.py,bre-17387639,1,1.1
+src/flask/testing.py,kurtatter,1,1.1
+src/flask/testing.py,lkk7,1,1.1
+src/flask/views.py,David Lord,18,38.3
+src/flask/views.py,Armin Ronacher,5,10.6
+src/flask/views.py,FND,3,6.4
+src/flask/views.py,Joel Perras,1,2.1
+src/flask/views.py,Priit Laes,1,2.1
+src/flask/views.py,Jeffrey Finkelstein,1,2.1
+src/flask/views.py,Jon Parise,1,2.1
+src/flask/views.py,Thomas Waldmann,1,2.1
+src/flask/views.py,Oliver Beattie,1,2.1
+src/flask/views.py,Daniel Neuhäuser,1,2.1
+src/flask/views.py,max demian,1,2.1
+src/flask/views.py,Petr Zemek,1,2.1
+src/flask/views.py,Parkayun,1,2.1
+src/flask/views.py,Daniel Quinn,1,2.1
+src/flask/views.py,Antoine Catton,1,2.1
+src/flask/views.py,Benjamin Dopplinger,1,2.1
+src/flask/views.py,kaveh,1,2.1
+src/flask/views.py,David Baumgold,1,2.1
+src/flask/views.py,LeeW,1,2.1
+src/flask/views.py,pgjones,1,2.1
+src/flask/views.py,Miguel Grinberg,1,2.1
+src/flask/views.py,Phil Jones,1,2.1
+src/flask/views.py,Bhushan Mohanraj,1,2.1
+src/flask/views.py,bre-17387639,1,2.1
+src/flask/wrappers.py,David Lord,28,27.2
+src/flask/wrappers.py,Armin Ronacher,24,23.3
+src/flask/wrappers.py,Adam Byrtek,8,7.8
+src/flask/wrappers.py,Keyan Pishdadian,7,6.8
+src/flask/wrappers.py,defuz,3,2.9
+src/flask/wrappers.py,Justin Quick,2,1.9
+src/flask/wrappers.py,Thomas Waldmann,2,1.9
+src/flask/wrappers.py,Markus Unterwaditzer,2,1.9
+src/flask/wrappers.py,pgjones,2,1.9
+src/flask/wrappers.py,jgraeme,1,1.0
+src/flask/wrappers.py,Steve Romanow,1,1.0
+src/flask/wrappers.py,Jeffrey Finkelstein,1,1.0
+src/flask/wrappers.py,Anton I. Sipos,1,1.0
+src/flask/wrappers.py,jfinkels,1,1.0
+src/flask/wrappers.py,Finbarr O'Callaghan,1,1.0
+src/flask/wrappers.py,Will Bowlin,1,1.0
+src/flask/wrappers.py,Daniel Neuhäuser,1,1.0
+src/flask/wrappers.py,max demian,1,1.0
+src/flask/wrappers.py,raimu,1,1.0
+src/flask/wrappers.py,INADA Naoki,1,1.0
+src/flask/wrappers.py,Augustus D'Souza,1,1.0
+src/flask/wrappers.py,Parkayun,1,1.0
+src/flask/wrappers.py,Miguel Grinberg,1,1.0
+src/flask/wrappers.py,ThiefMaster,1,1.0
+src/flask/wrappers.py,Jiri Kuncar,1,1.0
+src/flask/wrappers.py,Grant Wu,1,1.0
+src/flask/wrappers.py,Henry Chladil,1,1.0
+src/flask/wrappers.py,fphonor,1,1.0
+src/flask/wrappers.py,David Baumgold,1,1.0
+src/flask/wrappers.py,EtiennePelletier,1,1.0
+src/flask/wrappers.py,Jon S. Stumpf,1,1.0
+src/flask/wrappers.py,Stanislav Bushuev,1,1.0
+src/flask/wrappers.py,Adam Dangoor,1,1.0
+src/flask/wrappers.py,bre-17387639,1,1.0
+tests/test_converters.py,David Lord,3,75.0
+tests/test_converters.py,Elad Moshe,1,25.0
+tests/test_json.py,David Lord,7,77.8
+tests/test_json.py,Grey Li,1,11.1
+tests/test_json.py,default-303,1,11.1
+tests/test_session_interface.py,David Lord,3,75.0
+tests/test_session_interface.py,Matthew Preble,1,25.0
+tests/test_async.py,pgjones,6,50.0
+tests/test_async.py,David Lord,4,33.3
+tests/test_async.py,Miguel Grinberg,1,8.3
+tests/test_async.py,pre-commit-ci[bot],1,8.3
+src/flask/typing.py,David Lord,10,38.5
+src/flask/typing.py,pgjones,5,19.2
+src/flask/typing.py,Pascal Corpet,2,7.7
+src/flask/typing.py,Marat Sharafutdinov,1,3.8
+src/flask/typing.py,default-303,1,3.8
+src/flask/typing.py,Bojan Delić,1,3.8
+src/flask/typing.py,Stanislav Bushuev,1,3.8
+src/flask/typing.py,Justin Bull,1,3.8
+src/flask/typing.py,Grey Li,1,3.8
+src/flask/typing.py,Phil Jones,1,3.8
+src/flask/typing.py,Matthijs van der Vleuten,1,3.8
+src/flask/typing.py,CoolCat467,1,3.8
+src/flask/json/provider.py,David Lord,11,91.7
+src/flask/json/provider.py,pgjones,1,8.3
+examples/celery/make_celery.py,David Lord,1,100.0
+examples/celery/src/task_app/__init__.py,David Lord,2,100.0
+examples/celery/src/task_app/tasks.py,David Lord,1,100.0
+examples/celery/src/task_app/views.py,David Lord,1,100.0
+src/flask/sansio/app.py,Armin Ronacher,145,30.1
+src/flask/sansio/app.py,David Lord,115,23.9
+src/flask/sansio/app.py,pgjones,19,4.0
+src/flask/sansio/app.py,Ron DuPlain,15,3.1
+src/flask/sansio/app.py,defuz,10,2.1
+src/flask/sansio/app.py,Markus Unterwaditzer,8,1.7
+src/flask/sansio/app.py,Phil Schaf,8,1.7
+src/flask/sansio/app.py,Thomas Waldmann,7,1.5
+src/flask/sansio/app.py,Pedro Algarvio,4,0.8
+src/flask/sansio/app.py,Chris Rebert,4,0.8
+src/flask/sansio/app.py,Matt Wright,3,0.6
+src/flask/sansio/app.py,ThiefMaster,3,0.6
+src/flask/sansio/app.py,lord63,3,0.6
+src/flask/sansio/app.py,cerickson,3,0.6
+src/flask/sansio/app.py,Justin Quick,2,0.4
+src/flask/sansio/app.py,Simon Sapin,2,0.4
+src/flask/sansio/app.py,Finbarr O'Callaghan,2,0.4
+src/flask/sansio/app.py,Adrian,2,0.4
+src/flask/sansio/app.py,Daniel Neuhäuser,2,0.4
+src/flask/sansio/app.py,Petr Zemek,2,0.4
+src/flask/sansio/app.py,Martijn Pieters,2,0.4
+src/flask/sansio/app.py,Alan Hamlett,2,0.4
+src/flask/sansio/app.py,Jimmy McCarthy,2,0.4
+src/flask/sansio/app.py,Diggory Blake,2,0.4
+src/flask/sansio/app.py,John Moutafis,2,0.4
+src/flask/sansio/app.py,Jonah Lawrence,2,0.4
+src/flask/sansio/app.py,florentx,1,0.2
+src/flask/sansio/app.py,jgraeme,1,0.2
+src/flask/sansio/app.py,Dag Odenhall,1,0.2
+src/flask/sansio/app.py,mvantellingen,1,0.2
+src/flask/sansio/app.py,Sean Reifschneider,1,0.2
+src/flask/sansio/app.py,Matt Chisholm,1,0.2
+src/flask/sansio/app.py,Rémy Roy,1,0.2
+src/flask/sansio/app.py,Jesse Dubay,1,0.2
+src/flask/sansio/app.py,Joe Esposito,1,0.2
+src/flask/sansio/app.py,James Saryerwinnie,1,0.2
+src/flask/sansio/app.py,ekoka,1,0.2
+src/flask/sansio/app.py,Paul McMillan,1,0.2
+src/flask/sansio/app.py,Ryan Macy,1,0.2
+src/flask/sansio/app.py,Steve Leonard,1,0.2
+src/flask/sansio/app.py,Trey Long,1,0.2
+src/flask/sansio/app.py,Tobias Bieniek,1,0.2
+src/flask/sansio/app.py,Mark Steve Samson,1,0.2
+src/flask/sansio/app.py,Serge S. Koval,1,0.2
+src/flask/sansio/app.py,Karol Kuczmarski,1,0.2
+src/flask/sansio/app.py,Robert Picard,1,0.2
+src/flask/sansio/app.py,Kevin Burke,1,0.2
+src/flask/sansio/app.py,Maximilian Hils,1,0.2
+src/flask/sansio/app.py,Daniel Richman,1,0.2
+src/flask/sansio/app.py,Day Barr,1,0.2
+src/flask/sansio/app.py,Mikael Åhlén,1,0.2
+src/flask/sansio/app.py,Alexis Svinartchouk,1,0.2
+src/flask/sansio/app.py,Charles-Axel Dein,1,0.2
+src/flask/sansio/app.py,mjfroehlich,1,0.2
+src/flask/sansio/app.py,Shalabh Aggarwal,1,0.2
+src/flask/sansio/app.py,James Brewer,1,0.2
+src/flask/sansio/app.py,Michael Hall,1,0.2
+src/flask/sansio/app.py,Parkayun,1,0.2
+src/flask/sansio/app.py,Christopher Bunn,1,0.2
+src/flask/sansio/app.py,Wang Haowei,1,0.2
+src/flask/sansio/app.py,Joshua Carp,1,0.2
+src/flask/sansio/app.py,Christian Becker,1,0.2
+src/flask/sansio/app.py,Timo Furrer,1,0.2
+src/flask/sansio/app.py,Ivan Velichko,1,0.2
+src/flask/sansio/app.py,Miguel Grinberg,1,0.2
+src/flask/sansio/app.py,Aviv Cohn,1,0.2
+src/flask/sansio/app.py,Steffen Prince,1,0.2
+src/flask/sansio/app.py,Steven Loria,1,0.2
+src/flask/sansio/app.py,Jannis Leidel,1,0.2
+src/flask/sansio/app.py,Thomas Sanjurjo,1,0.2
+src/flask/sansio/app.py,Dave Barker,1,0.2
+src/flask/sansio/app.py,georgschoelly,1,0.2
+src/flask/sansio/app.py,Josh Soref,1,0.2
+src/flask/sansio/app.py,Afonso Queirós,1,0.2
+src/flask/sansio/app.py,Akbar Ibrahim,1,0.2
+src/flask/sansio/app.py,Pablo Marti,1,0.2
+src/flask/sansio/app.py,小明,1,0.2
+src/flask/sansio/app.py,Clenimar Filemon,1,0.2
+src/flask/sansio/app.py,Raphael Deem,1,0.2
+src/flask/sansio/app.py,Static,1,0.2
+src/flask/sansio/app.py,Hsiaoming Yang,1,0.2
+src/flask/sansio/app.py,John Bodley,1,0.2
+src/flask/sansio/app.py,jab,1,0.2
+src/flask/sansio/app.py,Sobolev Nikita,1,0.2
+src/flask/sansio/app.py,Neil Grey,1,0.2
+src/flask/sansio/app.py,Andrey Kislyuk,1,0.2
+src/flask/sansio/app.py,Florian Sachs,1,0.2
+src/flask/sansio/app.py,grahamlutz,1,0.2
+src/flask/sansio/app.py,Bijan Vakili,1,0.2
+src/flask/sansio/app.py,Fadhel_Chaabane,1,0.2
+src/flask/sansio/app.py,Josh Holland,1,0.2
+src/flask/sansio/app.py,Jesse Roberts,1,0.2
+src/flask/sansio/app.py,garenchan,1,0.2
+src/flask/sansio/app.py,moyosore,1,0.2
+src/flask/sansio/app.py,xtreak,1,0.2
+src/flask/sansio/app.py,Jimmy Jia,1,0.2
+src/flask/sansio/app.py,David Baumgold,1,0.2
+src/flask/sansio/app.py,EtiennePelletier,1,0.2
+src/flask/sansio/app.py,Frankie Liu,1,0.2
+src/flask/sansio/app.py,shidenggui,1,0.2
+src/flask/sansio/app.py,vorelq,1,0.2
+src/flask/sansio/app.py,Anthony Plunkett,1,0.2
+src/flask/sansio/app.py,Scott Crosby,1,0.2
+src/flask/sansio/app.py,John Zeringue,1,0.2
+src/flask/sansio/app.py,Daniel Pope,1,0.2
+src/flask/sansio/app.py,Jon S. Stumpf,1,0.2
+src/flask/sansio/app.py,aligoren,1,0.2
+src/flask/sansio/app.py,linchiwei123,1,0.2
+src/flask/sansio/app.py,raymond-devries,1,0.2
+src/flask/sansio/app.py,kevinanew,1,0.2
+src/flask/sansio/app.py,Jeenu Viswambharan,1,0.2
+src/flask/sansio/app.py,jackwardell,1,0.2
+src/flask/sansio/app.py,Christopher Nguyen,1,0.2
+src/flask/sansio/app.py,yk396,1,0.2
+src/flask/sansio/app.py,Bogdan Opanchuk,1,0.2
+src/flask/sansio/app.py,Alex Hedges,1,0.2
+src/flask/sansio/app.py,Marat Sharafutdinov,1,0.2
+src/flask/sansio/app.py,laggardkernel,1,0.2
+src/flask/sansio/app.py,Pascal Corpet,1,0.2
+src/flask/sansio/app.py,Adrian Moennich,1,0.2
+src/flask/sansio/app.py,Yourun-Proger,1,0.2
+src/flask/sansio/app.py,Pedro Torcatt,1,0.2
+src/flask/sansio/app.py,Matthias Paulsen,1,0.2
+src/flask/sansio/app.py,Colin Adams,1,0.2
+src/flask/sansio/app.py,Stanislav Bushuev,1,0.2
+src/flask/sansio/app.py,Tim Hoagland,1,0.2
+src/flask/sansio/app.py,dzcode,1,0.2
+src/flask/sansio/app.py,Ivan Sushkov,1,0.2
+src/flask/sansio/app.py,Grey Li,1,0.2
+src/flask/sansio/app.py,Phil Jones,1,0.2
+src/flask/sansio/app.py,Yang Yang,1,0.2
+src/flask/sansio/app.py,Maxim G. Ivanov,1,0.2
+src/flask/sansio/app.py,Heisenberg,1,0.2
+src/flask/sansio/app.py,bre-17387639,1,0.2
+src/flask/sansio/app.py,kadai0308,1,0.2
+src/flask/sansio/app.py,subhajitsaha01,1,0.2
+src/flask/sansio/blueprints.py,David Lord,40,34.8
+src/flask/sansio/blueprints.py,pgjones,16,13.9
+src/flask/sansio/blueprints.py,Armin Ronacher,14,12.2
+src/flask/sansio/blueprints.py,Ron DuPlain,3,2.6
+src/flask/sansio/blueprints.py,Pedro Algarvio,2,1.7
+src/flask/sansio/blueprints.py,Kenneth Reitz,2,1.7
+src/flask/sansio/blueprints.py,Markus Unterwaditzer,2,1.7
+src/flask/sansio/blueprints.py,ThiefMaster,2,1.7
+src/flask/sansio/blueprints.py,Alex Hedges,2,1.7
+src/flask/sansio/blueprints.py,Michał Bartoszkiewicz,1,0.9
+src/flask/sansio/blueprints.py,Reisen,1,0.9
+src/flask/sansio/blueprints.py,Sean Vieira,1,0.9
+src/flask/sansio/blueprints.py,Wouter Van Hemel,1,0.9
+src/flask/sansio/blueprints.py,Hyunjun Kim,1,0.9
+src/flask/sansio/blueprints.py,Daniel Neuhäuser,1,0.9
+src/flask/sansio/blueprints.py,defuz,1,0.9
+src/flask/sansio/blueprints.py,Parkayun,1,0.9
+src/flask/sansio/blueprints.py,RamiC,1,0.9
+src/flask/sansio/blueprints.py,Caratpine,1,0.9
+src/flask/sansio/blueprints.py,zcchen,1,0.9
+src/flask/sansio/blueprints.py,Hsiaoming Yang,1,0.9
+src/flask/sansio/blueprints.py,David Baumgold,1,0.9
+src/flask/sansio/blueprints.py,Michael E. Karpeles,1,0.9
+src/flask/sansio/blueprints.py,Frankie Liu,1,0.9
+src/flask/sansio/blueprints.py,Anthony Plunkett,1,0.9
+src/flask/sansio/blueprints.py,Daniel Pope,1,0.9
+src/flask/sansio/blueprints.py,vdanain,1,0.9
+src/flask/sansio/blueprints.py,yk396,1,0.9
+src/flask/sansio/blueprints.py,WolframAlph,1,0.9
+src/flask/sansio/blueprints.py,Matěj Volf,1,0.9
+src/flask/sansio/blueprints.py,Grey Li,1,0.9
+src/flask/sansio/blueprints.py,Marat Sharafutdinov,1,0.9
+src/flask/sansio/blueprints.py,Pascal Corpet,1,0.9
+src/flask/sansio/blueprints.py,Yourun-Proger,1,0.9
+src/flask/sansio/blueprints.py,Stanislav Bushuev,1,0.9
+src/flask/sansio/blueprints.py,Chris Hallacy,1,0.9
+src/flask/sansio/blueprints.py,Phil Jones,1,0.9
+src/flask/sansio/blueprints.py,Maxim G. Ivanov,1,0.9
+src/flask/sansio/blueprints.py,Josh Michael Karamuth,1,0.9
+src/flask/sansio/blueprints.py,Evgeny Mozhaev,1,0.9
+src/flask/sansio/blueprints.py,kadai0308,1,0.9
+src/flask/sansio/scaffold.py,David Lord,29,51.8
+src/flask/sansio/scaffold.py,pgjones,9,16.1
+src/flask/sansio/scaffold.py,Alex Hedges,3,5.4
+src/flask/sansio/scaffold.py,yk396,1,1.8
+src/flask/sansio/scaffold.py,Adrian Moennich,1,1.8
+src/flask/sansio/scaffold.py,Grey Li,1,1.8
+src/flask/sansio/scaffold.py,Pascal Corpet,1,1.8
+src/flask/sansio/scaffold.py,Yourun-Proger,1,1.8
+src/flask/sansio/scaffold.py,Pedro Torcatt,1,1.8
+src/flask/sansio/scaffold.py,Tushar Sadhwani,1,1.8
+src/flask/sansio/scaffold.py,Qingpeng Li,1,1.8
+src/flask/sansio/scaffold.py,Stanislav Bushuev,1,1.8
+src/flask/sansio/scaffold.py,Chris Hallacy,1,1.8
+src/flask/sansio/scaffold.py,Numerlor,1,1.8
+src/flask/sansio/scaffold.py,Evgeny Prigorodov,1,1.8
+src/flask/sansio/scaffold.py,Phil Jones,1,1.8
+src/flask/sansio/scaffold.py,Maxim G. Ivanov,1,1.8
+src/flask/sansio/scaffold.py,Cody Scott,1,1.8
+src/flask/app.py,David Lord,26,76.5
+src/flask/app.py,pgjones,6,17.6
+src/flask/app.py,bre-17387639,1,2.9
+src/flask/app.py,lkk7,1,2.9
+src/flask/blueprints.py,pgjones,2,40.0
+src/flask/blueprints.py,David Lord,2,40.0
+src/flask/blueprints.py,bre-17387639,1,20.0
+tests/test_request.py,David Lord,2,100.0
+tests/type_check/typing_app_decorators.py,David Lord,5,83.3
+tests/type_check/typing_app_decorators.py,pgjones,1,16.7
+tests/type_check/typing_error_handler.py,David Lord,2,100.0
+tests/type_check/typing_route.py,David Lord,6,60.0
+tests/type_check/typing_route.py,lecovi,1,10.0
+tests/type_check/typing_route.py,pgjones,1,10.0
+tests/type_check/typing_route.py,Phil Jones,1,10.0
+tests/type_check/typing_route.py,Matthijs van der Vleuten,1,10.0

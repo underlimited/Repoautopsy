@@ -26,18 +26,23 @@ def build_deadcode(folder):
     v = vulture.Vulture()
     v.scavenge([str(f) for f in find_py_files(root, SKIP_ALL)])
 
-    counts = {}
+    names = {}  # path -> the unused things found in that file
     for item in v.get_unused_code():
         if item.typ not in KINDS:
             continue
         path = Path(item.filename).resolve().relative_to(root).as_posix()
-        counts[path] = counts.get(path, 0) + 1
+        names.setdefault(path, []).append(f"{item.name} (line {item.first_lineno})")
 
     # one row for every file we report on, same as complexity.csv
     rows = []
     for f in find_py_files(root, SKIP_ALL | SKIP_REPORT):
         path = f.relative_to(root).as_posix()
-        rows.append({"path": path, "dead_items": counts.get(path, 0)})
+        found = names.get(path, [])
+        rows.append({
+            "path": path,
+            "dead_items": len(found),
+            "dead_names": ", ".join(found),
+        })
     return pd.DataFrame(rows)
 
 
